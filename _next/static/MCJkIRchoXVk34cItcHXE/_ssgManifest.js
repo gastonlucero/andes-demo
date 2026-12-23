@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002Fcarreras\u002F[slug]","\u002Fcarreras\u002F[slug]\u002Finscripcion","\u002Fhistorial\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
